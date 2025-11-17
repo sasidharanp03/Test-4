@@ -1,0 +1,79 @@
+                                        Experienced based life cycle 
+->It has experienced cycle person easy to access 
+-> then we continuous process of learning from experience and  employee life cycle has growth in experienced based life cycle.
+-> In experienced based life cycle are to identify potential defects in software testing.
+
+key experience based testing:
+*error guessing:
+->To identify their defects then we are rectify erroe to experience  to predict their defects occur in our software.
+* Exploratory testing:
+-> to explores their areas to their sites application most of promising for uncovering defects 
+*checklist based Testing:
+->It involves  using a pre defined checklist
+->checklists serve as a reminder of common test scenarios and potential vulnerabilities and we are area of focus on software testing
+* attack testing:
+-> It is a negative testing and security testing 
+-> then we provide their security protection are using unauthorized person can access
+->  tester can  understanding of security principles and attack testing
+characteristics of Experienced based testing:
+
+Reliance on Human Expertise:the individual skills, knowledge, and experience of the testers.
+Flexibility and Adaptability: less structured than formal testing methods, allowing forexploration.
+Effectiveness in Specific Contexts:Particularly valuable in situations with incomplete documentation, tight deadlines.
+Advantages:
+adaptability to documentation
+efficiency under time contraints
+Early developers feedback
+
+disadvantages:
+Repeatable chaallanges
+automation compatibility
+Tester Expertise
+
+
+                                    Test metrics
+
+->Test metrics are quantifiable measurements 
+->evaluate, track, and improve the efficiency, quality, and performance of testing processes
+->to decision-making, help identify areas for improvement
+->used to report progress to stakeholders in test metrics.
+
+types of test metrics
+->process metrics
+->product metrics
+->projects metrics
+Process Metrics: the  project's characteristics and execution are defined by process metrics. SDLC process's improvement and maintenance (Software Development Life Cycle).
+Product Metrics:  product's size, design, performance, quality, and complexity are defined by product metrics.
+                  Developers can  be improve the quality of their software development.
+Project Metrics: Project Metrics are used to assess a project's overall quality.
+
+                               Defects life cycle:
+ 
+-> Defects life cycles are bug is an error in a program that causes the application to perform and to create a formal document.
+->Defect Cycle varies from organization to organization ,from project to project because development procedures and platforms as well as testing methods and testing tools.
+-> while using the  no of states that can be a defect  are also  varies depending on different tools used in software testing
+
+New:
+-> as a tester to identifies a new defect and with defect tracking system.
+Assigned: 
+->The defect is assigned to a developer responsible
+Open/In Progress:
+-> to assigned developer is working on analyzing and fixing the defect.
+Fixed: 
+->The developer has implemented a solution for the defect as  (Fixed) ready for retest.
+Retest: 
+->  retests the fixed defect to verify that the issue is resolved their defects and then will be a no issue are start to introduced.
+Verified: 
+-> To verify their clered the defects then we conclude "Verified."
+Closed:
+-> Defects are clarify successful verification, the defect is closed.
+Reopened: 
+-> the retest fails or the defect reappears, it is marked as Reopened 
+Rejected:
+->If defect is found to be invalid then we can be rejected their like projects
+Deferred/Postponed:
+->If  defect is valid but not critical projects then it might be deferred or postponed.
+Duplicate:
+-> If the  new  reported defect is found to be identical then we are  already existing defect,it has duplicate.
+
+
